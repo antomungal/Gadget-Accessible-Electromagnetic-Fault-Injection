@@ -1,0 +1,14 @@
+{
+  "condition": "A",
+  "name": "No EM probe",
+  "repetition": 1,
+  "attempt": 1,
+  "path": "A/R01-attempt01",
+  "instructions": "Arduino adquiriendo con firmware original; sonda EM desconectada de A0; resistencia de 1 MOhm conservada; Pi desconectada; PVP2350 punta A0, pinza GND.",
+  "operator_notes": "Arduino ON acquiring with reference firmware; EM probe disconnected; 1 MOhm resistor retained between A0 and GND; Pi disconnected from power; PVP2350 x10 on A0 and Arduino GND.",
+  "started_utc": "2026-12-22T12:06:00.317256+00:00",
+  "status": "ACCEPTED",
+  "technical_status": "PASS",
+  "finished_utc": "2026-12-22T12:06:50.675915+00:00",
+  "blocks": 2
+}

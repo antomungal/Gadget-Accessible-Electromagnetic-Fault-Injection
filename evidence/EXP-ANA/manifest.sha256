@@ -1,0 +1,14 @@
+2d6291c582b23e74675062a86f9092a6d0e9283169217843e9ccbf016fa0ce1c  ./EMS-ANA-01/README.md
+6e12d7d1d488a515cb1787539113d2e2652a42c0a13ad975b6caa13d3ebf7d20  ./EMS-ANA-01/data/background.csv
+3f6d7fed63602d07877cab4328a976f2cb8f37a93dd8e980f302b3b76339f13a  ./EMS-ANA-01/data/preliminary-a0.csv
+6f3a87cba58f7a8ce1efe12fb8a6d5e6d5321ae98ca7f43943555b078a7df0f9  ./EMS-ANA-01/data/repeatability-raw.csv
+edce2ad899dd1207cab4a5c82a7627b24b3789a172c6c76777daf8d0d42134a8  ./EMS-ANA-01/photographs/Image (3).webp
+95a1e801a56e429a3aa9767a225c8d8010b318d746fb016a7925e4159682cbd5  ./EMS-ANA-01/photographs/Image (4).webp
+a867c8f441f4283d5969677ef8f7e7ec5d8c9b06a1a04ac9d06026b18fb37063  ./EMS-ANA-01/photographs/Image (5).webp
+a20fef641a7051dae1c91451168c04ce71f4742b5c2af562f49491c405bb166b  ./EMS-ANA-01/recompute_statistics.py
+4ff0f41d6ba1d9aa8e04f2db0976235e10b5c3ad1965ff9500fd728b2f84078d  ./EMS-ANA-01/results/ac-comparisons.csv
+c17154babe39cf8f086462b0082b9918c4fe0f6d56bf0f746ebf37d27b3be657  ./EMS-ANA-01/results/repeatability-summary.csv
+b985f8715d97a1f6cb48e4fef764831e2892cb309f0346ba65ccd09d7328016d  ./EMS-SA-04A/02_picoscope_campaign.py
+b68859a7031a267ffd9fbbbee2a0f3d6946c685b5ce77d2af45e90904a78771a  ./EMS-SA-04A/README.md
+14086f23b7bf0d51902f72fe811ca5bca0e5f86792c87a3dbff318ae211166a7  ./EMS-SA-04A/scope-integrity-verification.json
+dc4ecf74b0b5b744d55e9b23cf1120c9763e0e67ba3b976fbf176d5cbae5f405  ./README.md

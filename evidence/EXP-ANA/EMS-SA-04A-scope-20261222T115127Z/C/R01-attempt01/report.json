@@ -1,0 +1,14 @@
+{
+  "condition": "C",
+  "name": "Pi off",
+  "repetition": 1,
+  "attempt": 1,
+  "path": "C/R01-attempt01",
+  "instructions": "Arduino adquiriendo; sonda EM en posicion habitual fija; Pi apagada y desconectada de alimentacion; PVP2350 punta A0, pinza GND.",
+  "operator_notes": "Arduino ON acquiring with reference firmware; EM probe in original measurement position; Pi disconnected from power; 1 MOhm resistor retained; PVP2350 x10 on A0 and Arduino GND.",
+  "started_utc": "2026-12-22T12:10:51.275609+00:00",
+  "status": "ACCEPTED",
+  "technical_status": "PASS",
+  "finished_utc": "2026-12-22T12:11:00.567937+00:00",
+  "blocks": 2
+}

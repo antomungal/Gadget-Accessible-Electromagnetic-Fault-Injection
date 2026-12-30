@@ -1,0 +1,4 @@
+# EMS-SA-04A — Scope campaign source and integrity record
+The included source is the exact file provided by the author and matches the SHA-256 recorded inside the separately supplied original scope results archive. The archive is not duplicated here. Preserve the intact original campaign directory identified in scope-integrity-verification.json (including NPZ, CSV, campaign metadata, ledgers and manifests). If that directory is already present in Git, verify identity rather than overwriting or adding a duplicate ZIP. Treat photographs and multimeter data as separate evidence in EMS-ANA-01.
+
+The campaign was one instrument session with technical repetitions, not independent acquisition sessions. The reference/short checks are not a calibration of the Arduino ADC or a validation against aliasing. Metadata records nominal scope/probe scaling and possible loading/ground coupling. No new acquisition has been performed for this supplement.

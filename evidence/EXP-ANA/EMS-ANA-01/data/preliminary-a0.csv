@@ -1,0 +1,4 @@
+raspberry_pi_state,dc_mV,ac_mV
+off,25,100
+idle,8,150
+computational_load,87,130

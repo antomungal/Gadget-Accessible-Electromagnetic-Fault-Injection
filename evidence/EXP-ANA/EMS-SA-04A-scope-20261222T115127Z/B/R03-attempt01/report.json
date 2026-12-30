@@ -1,0 +1,14 @@
+{
+  "condition": "B",
+  "name": "EM probe far",
+  "repetition": 3,
+  "attempt": 1,
+  "path": "B/R03-attempt01",
+  "instructions": "Arduino adquiriendo; sonda EM conectada y alejada de Pi desconectada; PVP2350 punta A0, pinza GND; documentar distancia y orientacion.",
+  "operator_notes": "Arduino ON acquiring with reference firmware; EM probe connected and positioned away from Pi; Pi disconnected from power; 1 MOhm resistor retained; PVP2350 x10 on A0 and Arduino GND.",
+  "started_utc": "2026-12-22T12:09:14.358615+00:00",
+  "status": "ACCEPTED",
+  "technical_status": "PASS",
+  "finished_utc": "2026-12-22T12:10:42.159525+00:00",
+  "blocks": 2
+}

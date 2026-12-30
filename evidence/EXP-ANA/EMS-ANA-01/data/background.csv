@@ -1,0 +1,5 @@
+probe_configuration,dc_mV,ac_mV
+disconnected,1.0,80
+connected_away,1.3,100
+adjacent_to_pi_1,25.0,100
+adjacent_to_pi_2,1.5,133

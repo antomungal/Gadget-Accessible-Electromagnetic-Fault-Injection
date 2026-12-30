@@ -1,0 +1,28 @@
+{
+  "archive_name": "EMS-SA-04A-scope-results (1).zip",
+  "archive_size_bytes": 73083045,
+  "archive_sha256": "69f79cda334d09574ab61bd3e7fded7ee1bc732e024ed8f813ff66a88f1333bb",
+  "archive_campaign_path": "evidence/EXP-ANA/EMS-SA-04A-scope-20261222T115127Z/",
+  "archive_crc_check": "PASS",
+  "manifest_entries_checked": 173,
+  "manifest_hash_mismatches": 0,
+  "script_sha256": "b985f8715d97a1f6cb48e4fef764831e2892cb309f0346ba65ccd09d7328016d",
+  "script_matches_recorded_sha256": true,
+  "accepted_repetitions_by_condition": {
+    "D": 3,
+    "C": 3,
+    "A": 3,
+    "E": 3,
+    "B": 3,
+    "REF": 1,
+    "SHORT": 3
+  },
+  "complete_blocks": 38,
+  "blocks_marked_clipping": 0,
+  "campaign_started_utc": "2026-12-22T11:51:28.160020+00:00",
+  "campaign_finished_utc": "2026-12-22T12:16:00.780793+00:00",
+  "scope_model": "5443D",
+  "design": "One instrument session; operator re-established setup repetitions (not independent sessions); short technical blocks only. Original Arduino data collected separately.",
+  "limitations": "Nominal scope/probe scaling; loading and ground coupling possible; no hardware calibration, synchronization or anti-aliasing validation.",
+  "verification_scope": "Checked archive integrity, manifests, recorded script hash and summary status fields; hardware was not rerun and sample-level numerical summaries were not independently recomputed in this packaging step."
+}

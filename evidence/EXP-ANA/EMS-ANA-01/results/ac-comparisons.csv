@@ -1,0 +1,4 @@
+from_state,to_state,mean_difference_mV,relative_change_pct
+off,idle,104.60,73.25
+off,load,108.80,76.19
+idle,load,4.20,1.70

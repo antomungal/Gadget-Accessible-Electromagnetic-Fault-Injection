@@ -1,0 +1,14 @@
+{
+  "condition": "E",
+  "name": "Pi load",
+  "repetition": 3,
+  "attempt": 1,
+  "path": "E/R03-attempt01",
+  "instructions": "Misma posicion de sonda EM; Pi con carga legitima fija y documentada; Arduino adquiriendo; PVP2350 punta A0, pinza GND.",
+  "operator_notes": "Arduino ON acquiring with reference firmware; EM probe in original fixed measurement position; Raspberry Pi running four CPU-bound Python workers; 1 MOhm resistor retained; PVP2350 x10 on A0 and Arduino GND.",
+  "started_utc": "2026-12-22T12:15:54.172751+00:00",
+  "status": "ACCEPTED",
+  "technical_status": "PASS",
+  "finished_utc": "2026-12-22T12:16:00.645696+00:00",
+  "blocks": 2
+}

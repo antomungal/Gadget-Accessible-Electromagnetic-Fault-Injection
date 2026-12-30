@@ -1,0 +1,15 @@
+{
+  "condition": "REF",
+  "name": "Reference check",
+  "repetition": 1,
+  "attempt": 1,
+  "path": "REF/R01-attempt01",
+  "instructions": "Punta PVP2350 en la salida de compensacion (1 kHz, 3 Vpp nominales); pinza en carcasa BNC; Arduino desconectado del scope.",
+  "operator_notes": "PVP2350 x10 connected to PicoScope channel A; probe tip on compensation terminal; ground clip on BNC shell; no electrical connection to Arduino.",
+  "started_utc": "2026-12-22T12:00:31.975213+00:00",
+  "status": "ACCEPTED",
+  "reference_sanity_gate": "dominant 10-5000 Hz peak in 990-1010 Hz and p99-p01 2-4 V; broad functional check, not calibration",
+  "technical_status": "PASS",
+  "finished_utc": "2026-12-22T12:01:11.533609+00:00",
+  "blocks": 2
+}
